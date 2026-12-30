@@ -170,8 +170,7 @@ class HomeScreen extends StatelessWidget {
 
             // 1. الرصيد الأساسي
         Selector<YouCode, String>(
-          selector: (context, provider) =>
-          provider.userData['main_balance']?.toString() ?? '0',
+          selector: (context, provider) => provider.userData['main_balance']?.toString() ?? '0',
           builder: (context, value, child) {
             return BalanceCard(
               title: 'الرصيد الأساسي',

@@ -101,7 +101,11 @@ class LoginScreen extends StatelessWidget {
 
                   width: 160, // عرض مخصص للزر
                   height: 50,
-                  child: FilledButton(onPressed: ()async{
+                  child: FilledButton(
+                    style: FilledButton.styleFrom(
+                      backgroundColor: const Color(0xFF165B7A),
+                    ),
+                    onPressed: ()async{
                     bool issccess=await context.read<YouCode>().sendData(phonenum: phonenum.text);
                     if(issccess == true) {
                       Navigator.push(context, MaterialPageRoute(builder: (context) => MainContainerScreen(),));

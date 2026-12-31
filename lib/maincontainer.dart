@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'formlanguge.dart';
 import 'home.dart';
 import 'services_sceen.dart';
 import 'transfer_screen.dart';
@@ -123,7 +124,9 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
 
                 // 3. تغيير اللغة
                 InkWell(
-                  onTap: () {},
+                  onTap: () {
+                    Navigator.push(context, MaterialPageRoute(builder: (f)=>Formlanguge()));
+                  },
                   child: Padding(
                     padding: EdgeInsets.symmetric(horizontal: 24.0, vertical: 16.0),
                     child: Row(

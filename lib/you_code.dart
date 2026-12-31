@@ -8,7 +8,7 @@ class YouCode extends ChangeNotifier {
 
   Future<bool> sendData({required String phonenum}) async {
     var carddata = await post(
-      Uri.parse("http://192.168.117.1:85/projectyou/login.php"),
+      Uri.parse("http://192.168.179.1/projectyou/login.php"),
       body: {"phonenum": phonenum},
     );
 
@@ -31,7 +31,7 @@ class YouCode extends ChangeNotifier {
     String senderPhone = userData['phone_number']?.toString() ?? '';
 
     var response = await post(
-      Uri.parse("http://192.168.117.1:85/projectyou/transfer.php"),
+      Uri.parse("http://192.168.179.1/projectyou/transfer.php"),
       body: {
         "sender_phone": senderPhone,
         "receiver_phone": receiverPhone.trim(),

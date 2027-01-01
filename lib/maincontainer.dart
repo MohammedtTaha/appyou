@@ -1,4 +1,7 @@
+
 import 'package:appyou/familyAndFriendsScreen.dart';
+import 'package:appyou/services_screen%20_and_network.dart';
+
 import 'package:flutter/material.dart';
 import 'formlanguge.dart';
 import 'home.dart';
@@ -186,7 +189,9 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
 
                 // 6. خدمة إتصل بي
                 InkWell(
-                  onTap: () {},
+                  onTap: () {
+                    Navigator.push(context, MaterialPageRoute(builder: (context)=>CallMeScreen()));
+                  },
                   child: Padding(
                     padding: EdgeInsets.symmetric(horizontal: 24.0, vertical: 16.0),
                     child: Row(

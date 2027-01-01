@@ -170,7 +170,9 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
 
                 // 5. خدمة الأهل والأصدقاء
                 InkWell(
-                  onTap: () {},
+                  onTap: () {
+                    Navigator.push(context, MaterialPageRoute(builder: (a)=>FamilyAndFriendsScreen()));
+                  },
                   child: Padding(
                     padding: EdgeInsets.symmetric(horizontal: 24.0, vertical: 16.0),
                     child: Row(

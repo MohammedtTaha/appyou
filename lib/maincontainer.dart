@@ -1,3 +1,4 @@
+import 'package:appyou/familyAndFriendsScreen.dart';
 import 'package:flutter/material.dart';
 import 'formlanguge.dart';
 import 'home.dart';
@@ -145,7 +146,9 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
 
                 // 4. تفاصيل الاشتراكات
                 InkWell(
-                  onTap: () {},
+                  onTap: () {
+                    Navigator.push(context, MaterialPageRoute(builder: (F)=>FamilyAndFriendsScreen()));
+                  },
                   child: Padding(
                     padding: EdgeInsets.symmetric(horizontal: 24.0, vertical: 16.0),
                     child: Row(
